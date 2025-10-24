@@ -1,0 +1,57 @@
+{
+  "app": "superset",
+  "entrypoints": {
+    "preamble": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.63306707.entry.js",
+        "/static/assets/vendors-node_modules_rc-component_color-picker_es_index_js-node_modules_rc-component_mutate-o-02cd5f.f2e20eac.entry.js",
+        "/static/assets/preamble.1f5921eb.entry.js"
+      ]
+    },
+    "theme": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.63306707.entry.js",
+        "/static/assets/vendors-node_modules_rc-component_color-picker_es_index_js-node_modules_rc-component_mutate-o-02cd5f.f2e20eac.entry.js",
+        "/static/assets/theme.185ed1de.entry.js"
+      ]
+    },
+    "menu": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.63306707.entry.js",
+        "/static/assets/vendors-node_modules_rc-component_color-picker_es_index_js-node_modules_rc-component_mutate-o-02cd5f.f2e20eac.entry.js",
+        "/static/assets/vendors-node_modules_reduxjs_toolkit_dist_query_react_rtk-query-react_esm_js-node_modules_day-91e800.9be67858.entry.js",
+        "/static/assets/packages_superset-ui-core_src_ui-overrides_ExtensionsRegistry_ts-src_components_UiConfigConte-27f319.88aef813.entry.js",
+        "/static/assets/menu.bd79f8a0.entry.js"
+      ]
+    },
+    "spa": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.63306707.entry.js",
+        "/static/assets/thumbnail.06dab13c.entry.js",
+        "/static/assets/vendors-node_modules_rc-component_color-picker_es_index_js-node_modules_rc-component_mutate-o-02cd5f.f2e20eac.entry.js",
+        "/static/assets/vendors-node_modules_reduxjs_toolkit_dist_query_react_rtk-query-react_esm_js-node_modules_day-91e800.9be67858.entry.js",
+        "/static/assets/vendors-node_modules_ace-builds_src-min-noconflict_mode-css_js-node_modules_ace-builds_src-mi-53c4d7.768d6eb2.entry.js",
+        "/static/assets/packages_superset-ui-core_src_ui-overrides_ExtensionsRegistry_ts-src_components_UiConfigConte-27f319.88aef813.entry.js",
+        "/static/assets/src_components_MessageToasts_ToastContainer_tsx-src_setup_setupCodeOverrides_ts-src_setup_set-aa4376.1e3ddb09.entry.js",
+        "/static/assets/spa.16d99934.entry.js"
+      ]
+    },
+    "embedded": {
+      "css": [],
+      "js": [
+        "/static/assets/vendors.63306707.entry.js",
+        "/static/assets/thumbnail.06dab13c.entry.js",
+        "/static/assets/vendors-node_modules_rc-component_color-picker_es_index_js-node_modules_rc-component_mutate-o-02cd5f.f2e20eac.entry.js",
+        "/static/assets/vendors-node_modules_reduxjs_toolkit_dist_query_react_rtk-query-react_esm_js-node_modules_day-91e800.9be67858.entry.js",
+        "/static/assets/vendors-node_modules_ace-builds_src-min-noconflict_mode-css_js-node_modules_ace-builds_src-mi-53c4d7.768d6eb2.entry.js",
+        "/static/assets/packages_superset-ui-core_src_ui-overrides_ExtensionsRegistry_ts-src_components_UiConfigConte-27f319.88aef813.entry.js",
+        "/static/assets/src_components_MessageToasts_ToastContainer_tsx-src_setup_setupCodeOverrides_ts-src_setup_set-aa4376.1e3ddb09.entry.js",
+        "/static/assets/embedded.6b96929a.entry.js"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"index.d.ts","sourceRoot":"","sources":["../../../src/components/Avatar/index.tsx"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;GAiBG;AAGH,OAAO,KAAK,EAAE,WAAW,EAAE,UAAU,IAAI,gBAAgB,EAAE,MAAM,SAAS,CAAC;AAE3E,wBAAgB,MAAM,CAAC,KAAK,EAAE,WAAW,oDAExC;AAED,wBAAgB,WAAW,CAAC,KAAK,EAAE,gBAAgB,oDAElD;AAED,YAAY,EAAE,WAAW,EAAE,gBAAgB,EAAE,CAAC"}
