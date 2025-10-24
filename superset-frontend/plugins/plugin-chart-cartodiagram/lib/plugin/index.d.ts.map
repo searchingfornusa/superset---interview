@@ -1,1 +1,0 @@
-{"version":3,"file":"index.d.ts","sourceRoot":"","sources":["../../src/plugin/index.ts"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;GAiBG;AACH,OAAO,EAAoB,WAAW,EAAE,MAAM,mBAAmB,CAAC;AAUlE,OAAO,EAAE,iCAAiC,EAAE,MAAM,UAAU,CAAC;AAG7D,MAAM,CAAC,OAAO,OAAO,kBAAmB,SAAQ,WAAW;gBAC7C,IAAI,EAAE,iCAAiC;CA6CpD"}

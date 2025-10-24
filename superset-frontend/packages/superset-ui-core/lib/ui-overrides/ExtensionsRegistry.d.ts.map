@@ -1,1 +1,0 @@
-{"version":3,"file":"ExtensionsRegistry.d.ts","sourceRoot":"","sources":["../../src/ui-overrides/ExtensionsRegistry.ts"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;GAiBG;AACH,OAAO,EAAE,aAAa,EAAE,MAAM,WAAW,CAAC;AAE1C,OAAO,EAAE,UAAU,EAAE,MAAM,SAAS,CAAC;AAErC;;;GAGG;AACH,cAAM,kBAAmB,SAAQ,aAAa,CAAC,UAAU,CAAC;IACxD,IAAI,SAAwB;CAC7B;AAED,eAAO,MAAM,qBAAqB,0BAAwC,CAAC"}

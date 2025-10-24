@@ -1,3 +1,0 @@
-import { TimeseriesChartTransformedProps } from './types';
-export default function EchartsTimeseries({ formData, height, width, echartOptions, groupby, labelMap, selectedValues, setDataMask, setControlValue, legendData, onContextMenu, onLegendStateChanged, onFocusedSeries, xValueFormatter, xAxis, refs, emitCrossFilters, coltypeMapping, onLegendScroll, }: TimeseriesChartTransformedProps): import("@emotion/react/jsx-runtime").JSX.Element;
-//# sourceMappingURL=EchartsTimeseries.d.ts.map

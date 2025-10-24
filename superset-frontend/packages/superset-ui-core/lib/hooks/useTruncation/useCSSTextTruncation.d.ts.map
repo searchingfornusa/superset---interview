@@ -1,1 +1,0 @@
-{"version":3,"file":"useCSSTextTruncation.d.ts","sourceRoot":"","sources":["../../../src/hooks/useTruncation/useCSSTextTruncation.ts"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;GAiBG;AAGH,OAAO,EAA+B,SAAS,EAAE,MAAM,OAAO,CAAC;AAE/D;;;GAGG;AACH,eAAO,MAAM,aAAa,2CAIzB,CAAC;AAEF;;;;;GAKG;AACH,QAAA,MAAM,oBAAoB;;;MAEvB,CAAC,UAAU,CAAC,CAAC,EAAE,OAAO,CA+BxB,CAAC;AAEF,eAAe,oBAAoB,CAAC"}

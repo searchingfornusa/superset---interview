@@ -1,1 +1,0 @@
-{"version":3,"file":"getPointsFromPolygon.js","sourceRoot":"","sources":["../../src/utils/getPointsFromPolygon.ts"],"names":[],"mappings":"AAuCA,MAAM,CAAC,OAAO,UAAU,oBAAoB,CAC1C,OAAqD;IAErD,OAAO,UAAU,IAAI,OAAO,CAAC,OAAO;QAClC,CAAC,CAAC,OAAO,CAAC,OAAO,CAAC,QAAQ,CAAC,WAAW,CAAC,CAAC,CAAC;QACzC,CAAC,CAAC,OAAO,CAAC,OAAO,CAAC;AACtB,CAAC"}

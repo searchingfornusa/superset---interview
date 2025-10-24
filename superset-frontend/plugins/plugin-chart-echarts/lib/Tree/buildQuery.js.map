@@ -1,1 +1,0 @@
-{"version":3,"file":"buildQuery.js","sourceRoot":"","sources":["../../src/Tree/buildQuery.ts"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;GAiBG;AACH,OAAO,EAAE,iBAAiB,EAAiB,MAAM,mBAAmB,CAAC;AAErE,MAAM,CAAC,OAAO,UAAU,UAAU,CAAC,QAAuB;IACxD,OAAO,iBAAiB,CAAC,QAAQ,EAAE;QACjC,WAAW,EAAE;YACX,EAAE,EAAE,SAAS;YACb,MAAM,EAAE,SAAS;YACjB,IAAI,EAAE,SAAS;SAChB;KACF,CAAC,CAAC;AACL,CAAC"}

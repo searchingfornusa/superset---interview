@@ -1,1 +1,0 @@
-{"version":3,"file":"buildQuery.js","sourceRoot":"","sources":["../../../src/BigNumber/BigNumberTotal/buildQuery.ts"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;GAiBG;AACH,OAAO,EAAE,iBAAiB,EAAiB,MAAM,mBAAmB,CAAC;AAErE,MAAM,CAAC,OAAO,UAAU,UAAU,CAAC,QAAuB;IACxD,OAAO,iBAAiB,CAAC,QAAQ,EAAE,eAAe,CAAC,EAAE,CAAC,CAAC,eAAe,CAAC,CAAC,CAAC;AAC3E,CAAC"}

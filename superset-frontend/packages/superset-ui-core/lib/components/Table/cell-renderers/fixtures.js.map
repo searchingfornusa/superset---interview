@@ -1,1 +1,0 @@
-{"version":3,"file":"fixtures.js","sourceRoot":"","sources":["../../../../src/components/Table/cell-renderers/fixtures.ts"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;GAiBG;AACH,MAAM,CAAC,MAAM,UAAU,GAAG;IACxB,GAAG,EAAE,CAAC;IACN,UAAU,EAAE,UAAU;IACtB,QAAQ,EAAE,WAAW;IACrB,QAAQ,EAAE,IAAI;IACd,UAAU,EAAE,IAAI;CACjB,CAAC"}
