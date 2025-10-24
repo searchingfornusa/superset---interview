@@ -1,0 +1,2 @@
+export default function validateServerPagination(v: unknown, serverPagination: boolean, maxValueWithoutServerPagination: number, maxServer: number): string | false;
+//# sourceMappingURL=validateServerPagination.d.ts.map

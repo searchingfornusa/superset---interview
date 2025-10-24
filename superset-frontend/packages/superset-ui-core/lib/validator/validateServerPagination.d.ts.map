@@ -1,0 +1,1 @@
+{"version":3,"file":"validateServerPagination.d.ts","sourceRoot":"","sources":["../../src/validator/validateServerPagination.ts"],"names":[],"mappings":"AAoBA,MAAM,CAAC,OAAO,UAAU,wBAAwB,CAC9C,CAAC,EAAE,OAAO,EACV,gBAAgB,EAAE,OAAO,EACzB,+BAA+B,EAAE,MAAM,EACvC,SAAS,EAAE,MAAM,kBAalB"}

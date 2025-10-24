@@ -1,0 +1,1 @@
+{"version":3,"file":"transformProps.js","sourceRoot":"","sources":["../../../src/layers/Heatmap/transformProps.ts"],"names":[],"mappings":"AAmBA,OAAO,EAAE,qBAAqB,EAAE,MAAM,iBAAiB,CAAC;AAExD,MAAM,CAAC,OAAO,UAAU,cAAc,CAAC,UAAsB;IAC3D,OAAO,qBAAqB,CAAC,UAAU,CAAC,CAAC;AAC3C,CAAC"}

@@ -1,0 +1,49 @@
+/**
+ * Superset API error types.
+ * Ref: https://github.com/apache/incubator-superset/blob/318e5347bc6f88119725775baa4ab9a398a6f0b0/superset/errors.py#L24
+ *
+ * TODO: migrate superset-frontend/@superset-ui/core/components/ErrorMessage/types.ts over
+ */
+export var SupersetApiErrorType;
+(function (SupersetApiErrorType) {
+    // Generic unknown error
+    SupersetApiErrorType["UnknownError"] = "UNKNOWN_ERROR";
+    // Frontend errors
+    SupersetApiErrorType["FrontendCsrfError"] = "FRONTEND_CSRF_ERROR";
+    SupersetApiErrorType["FrontendNetworkError"] = "FRONTEND_NETWORK_ERROR";
+    SupersetApiErrorType["FrontendTimeoutError"] = "FRONTEND_TIMEOUT_ERROR";
+    // DB Engine errors,
+    SupersetApiErrorType["GenericDbEngineError"] = "GENERIC_DB_ENGINE_ERROR";
+    // Viz errors,
+    SupersetApiErrorType["VizGetDfError"] = "VIZ_GET_DF_ERROR";
+    SupersetApiErrorType["UnknownDatasourceTypeError"] = "UNKNOWN_DATASOURCE_TYPE_ERROR";
+    SupersetApiErrorType["FailedFetchingDatasourceInfoError"] = "FAILED_FETCHING_DATASOURCE_INFO_ERROR";
+    // Security access errors,
+    SupersetApiErrorType["TableSecurityAccessError"] = "TABLE_SECURITY_ACCESS_ERROR";
+    SupersetApiErrorType["DatasourceSecurityAccessError"] = "DATASOURCE_SECURITY_ACCESS_ERROR";
+    SupersetApiErrorType["MissingOwnershipError"] = "MISSING_OWNERSHIP_ERROR";
+})(SupersetApiErrorType || (SupersetApiErrorType = {}));
+export class SupersetApiError extends Error {
+    constructor({ status, statusText, message, link, extra, stack, error_type: errorType, originalError, }) {
+        super(message);
+        const originalErrorStack = stack ||
+            (originalError instanceof Error ? originalError.stack : undefined);
+        this.stack =
+            originalErrorStack && this.stack
+                ? [
+                    this.stack.split('\n')[0],
+                    ...originalErrorStack.split('\n').slice(1),
+                ].join('\n')
+                : this.stack;
+        this.name = 'SupersetApiError';
+        this.errorType = errorType || SupersetApiErrorType.UnknownError;
+        this.extra = extra || {};
+        if (link) {
+            this.extra.link = link;
+        }
+        this.status = status;
+        this.statusText = statusText;
+        this.originalError = originalError;
+    }
+}
+//# sourceMappingURL=types.js.map

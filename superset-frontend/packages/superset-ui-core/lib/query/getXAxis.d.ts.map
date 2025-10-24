@@ -1,0 +1,1 @@
+{"version":3,"file":"getXAxis.d.ts","sourceRoot":"","sources":["../../src/query/getXAxis.ts"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;GAiBG;AACH,OAAO,EAIL,aAAa,EACb,eAAe,EACf,QAAQ,EACT,MAAM,mBAAmB,CAAC;AAE3B,eAAO,MAAM,UAAU,aAAc,aAAa,YACd,CAAC;AAErC,eAAO,MAAM,cAAc,aACf,aAAa,KACtB,SAAS,eAAe,CAU1B,CAAC;AAEF,eAAO,MAAM,aAAa,aAAc,aAAa,KAAG,SAAS,MAAM,CAMtE,CAAC"}
